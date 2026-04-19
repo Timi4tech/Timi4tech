@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import TraceSure from "./assets/TraceSure.png";
 import TeachBase from "./assets/TeachBase.png";
 import StreamFerry from "./assets/StreamFerry.png";
-import SignatureCredential from "./assets/signatureCredential.png";
+import SignatureCredential from "./assets/SignatureCredential.png";
 import Padimi from "./assets/Padimi.png";
 import Kaegowoman from "./assets/Kaegowoman.png";
 
